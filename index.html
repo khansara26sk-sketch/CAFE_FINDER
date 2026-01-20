@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cafe Finder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="sheet.css">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <h1>☕ Cafe Finder</h1>
+            <p>Find real cafes in any city using live data</p>
+        </header>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="search"
+                placeholder="Enter city name (Agra, Delhi, Mumbai...)"
+                autocomplete="off"
+            />
+            <p class="note">Press <strong>Enter</strong> to search</p>
+        </div>
+
+        <p id="status" class="status-text"></p>
+
+ 
+        <div id="cafe-list" class="cafe-grid">
+        </div>
+
+        <footer class="footer">
+            <p>Powered by OpenStreetMap & Overpass API</p>
+        </footer>
+
+    </div>
+
+
+    <div id="cafe-modal" class="modal hidden">
+        <div class="modal-content">
+
+            <span id="close-modal" class="close-btn">&times;</span>
+
+            <img
+                id="modal-image"
+                src=""
+                alt="Cafe Image"
+            >
+
+            <h2 id="modal-name">Cafe Name</h2>
+
+            <p id="modal-type"></p>
+            <p id="modal-address"></p>
+            <p id="modal-hours"></p>
+            <p id="modal-phone"></p>
+
+            <a
+                id="modal-map"
+                href="#"
+                target="_blank"
+                class="map-link"
+            >
+                📍 Open in Google Maps
+            </a>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
